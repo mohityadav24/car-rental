@@ -51,13 +51,5 @@ npm install
 npm run dev
 ```
 
-## Screenshots  
-*(Add some screenshots later)*  
 
-## Folder Structure  
-```
-backend/       # API code
-frontend/      # React app
-  └─ rentacar/ # Main frontend
-```
 
